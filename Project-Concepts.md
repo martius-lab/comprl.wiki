@@ -5,11 +5,9 @@ This Project has 3 types of IDs:
 2. `player_id`:
 3. `game_id`
 
-# Twisted: AMP-Protocol
+# Class structure
 
-# Database: SQLite
-
-# Machmaking: Openskill
+# Documentation
 
 # Coding conventions
 This project follows the [Google-Styleguide](https://google.github.io/styleguide/)
