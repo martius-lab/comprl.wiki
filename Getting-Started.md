@@ -11,7 +11,7 @@ python -m comprl.server --config="path/to/config.toml"
 ```
 
 ## `IGame` Interface
-## `Gymnasium` Interface
+## Gymnasium Interface
 
 # Client
 
