@@ -1,6 +1,7 @@
 # Table of Contents 
 
 ## [Getting Started](https://github.com/martius-lab/teamproject-competition-server/wiki/Getting-Started)
+
 1. [Server](https://github.com/martius-lab/teamproject-competition-server/wiki/Getting-Started#Server)
 2. [Client](https://github.com/martius-lab/teamproject-competition-server/wiki/Getting-Started#Client)
 3. [Examples](https://github.com/martius-lab/teamproject-competition-server/wiki/Getting-Started#Examples)
