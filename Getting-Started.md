@@ -83,6 +83,38 @@ For implementing a new client, utilize the `comprl.client` package. Here, you ca
 
 The `Agent` class also supports decorators for an easy implementation of the needed functions. A simple example for these can be found in [`examples/simple/agent.py`](https://github.com/martius-lab/teamproject-competition-server/blob/main/examples/simple/agent.py).
 
+## `Agent` Interface
+The functions of `Agent` and their expected behavior are: (the same as in the presentation slides)
+
+- `get_step(obv: list[float]) -> list[float]`
+
+  * has to be implemented
+  * gets an observation as input
+  * returns the next action
+  * How to interpret the observation and the action has to be specified separately
+
+- `on_start_game(game_id: UUID)`
+
+  * is called, when the game starts
+  * Game-ID (UUID) can be stored to find games later
+
+- `on_end_game(result: bool, stats: list[float])`
+
+  * is called, when the game ends
+  * Result indicates, if the game was won
+  * Stats are all statistics that the player should receive (e.g. scores)
+
+- `is_ready() -> bool`
+
+  * Is called, to ask if the client is ready for an other game
+  * Can be used to disconnect smoothly (e.g. after 10 games)
+  * Retuns true by default
+
+- `on_error(msg)`, `on_message(msg)`, `on_disconnect()`
+
+  * Are used for communication from the server to the client
+  * Print a message by default
+
 # Scripts
 ```sh
 #script to add dummy user to the user database
