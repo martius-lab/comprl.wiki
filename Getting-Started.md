@@ -62,6 +62,8 @@ Additionally the files of hockey games support the following keys:
 - `observations_round_0`: observations of the first round
 - ...
 
+# Web
+
 
 # Client
 
