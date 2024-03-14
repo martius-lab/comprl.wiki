@@ -14,5 +14,15 @@
 - Open source and license-free
 
 # Machmaking: Openskill
+Matchmaking based on [openskill](openskill.me):
+
+* alternative to microsofts true skill
+* open source
+* easy to use like trueskill
+* suitable for more variants of multiplayer games (not relevant)
+
+We used the [Plackett-Luce Model](https://openskill.me/en/stable/api/openskill/models/weng_lin/plackett_luce/index.html#openskill.models.weng_lin.plackett_luce.PlackettLuce)
+
+* standard model fo most types of games
 
 # Website: React
