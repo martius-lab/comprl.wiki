@@ -74,7 +74,18 @@ Additionally the files of hockey games support the following keys:
 - `observations_round_0`: observations of the first round
 - ...
 
-# Web
+## Scripts
+```sh
+#script to add dummy user to the user database
+python -m comprl.scripts.dummy_user
+
+#script to add new user to the user database
+python -m comprl.scripts.new_user
+
+#script to reset the game database and the mu and sigma in the user database
+python -m comprl.scripts.reset
+```
+- config file, parsing is supported
 
 
 # Client
@@ -115,18 +126,7 @@ The functions of `Agent` and their expected behavior are: (the same as in the pr
   * Are used for communication from the server to the client
   * Print a message by default
 
-# Scripts
-```sh
-#script to add dummy user to the user database
-python -m comprl.scripts.dummy_user
-
-#script to add new user to the user database
-python -m comprl.scripts.new_user
-
-#script to reset the game database and the mu and sigma in the user database
-python -m comprl.scripts.reset
-```
-- config file, parsing is supported
+# Web
 
 # Examples
 
