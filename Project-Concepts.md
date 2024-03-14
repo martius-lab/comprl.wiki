@@ -33,6 +33,10 @@ This Project has 3 types of IDs:
 * unique for every user (automatically generated)
 * used for authentication when connecting an agent to the server
 
+# AMP Protocol - `shared/commands`
+![grafik](https://github.com/martius-lab/teamproject-competition-server/assets/116295458/ad04df99-6228-4033-98fa-af8e1a05d17a)
+
+
 # Class structure
 
 # Documentation
