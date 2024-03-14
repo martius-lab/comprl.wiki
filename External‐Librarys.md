@@ -26,3 +26,4 @@ We used the [Plackett-Luce Model](https://openskill.me/en/stable/api/openskill/m
 * standard model fo most types of games
 
 # Website: React
+Using React with Remix and Material UI can streamline the development process, improve performance, and enhance the user experience of web applications.
