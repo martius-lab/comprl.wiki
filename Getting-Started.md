@@ -6,12 +6,44 @@ To host your competition, implement a new game by inheriting from the `IGame` cl
 #display all possible command line arguments
 python -m comprl.server --h
 
-#run server by providing a config file
+#run the server by providing a config file
 python -m comprl.server --config="path/to/config.toml"
 ```
 
 ## `IGame` Interface
-## Gymnasium Interface
+The functions of `IGame` and their expected behavior are: (the same as in the presentation slides)
+- `self.players: dict[PlayerID, Player]`
+  Dictionary with all players of the game
+
+- `self.scores: dict[PlayerID, float]`
+  Dictionary with all scores (defaults to all scores 0.0)
+
+- `update(actions: dict[PlayerID, list[float]]) -> bool`
+
+  * Updates the environment 
+  * Input: All the collected actions in a dictionary
+  * Returns `True` if the game should end `False` otherwise
+
+- `_validate_action(action: list[float])`
+
+  * Returns `True` if the action is valid
+  * Disconnects the player if the action is invalid which ends the game
+
+- `_get_observation(id: PlayerID) -> list[float]`
+  * Returns the observation that should be sent to this player
+  * Observations can be sent to each player individually (e.g. for left and right players)
+
+- `_player_won(id: PlayerID) -> bool`
+
+  * Returns `True` if the player has won, `False` otherwise
+  * Should return `False` for all players in case of a draw
+
+- `_player_stats(id: PlayerID) -> list[float]`
+
+  * Is called at the end of the game
+  * Can be used to communicate Statistics at the end of the game
+  * e.g. scores, disconnects, rounds, ...
+
 ## Config File
 
 # Client
@@ -28,7 +60,7 @@ For implementing a new client, utilize the `comprl.client` package. Here, you ca
 #run game by providing a config file
 python -m comprl.server --config="examples/simple/config.toml"
 
-#run agend
+#run agent
 python -m examples.simple.agent
 ```
 
