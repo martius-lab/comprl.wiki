@@ -83,6 +83,19 @@ For implementing a new client, utilize the `comprl.client` package. Here, you ca
 
 The `Agent` class also supports decorators for an easy implementation of the needed functions. A simple example for these can be found in [`examples/simple/agent.py`](https://github.com/martius-lab/teamproject-competition-server/blob/main/examples/simple/agent.py).
 
+# Scripts
+```sh
+#script to add dummy user to the user database
+python -m comprl.scripts.dummy_user
+
+#script to add new user to the user database
+python -m comprl.scripts.new_user
+
+#script to reset the game database and the mu and sigma in the user database
+python -m comprl.scripts.reset
+```
+- config file, parsing is supported
+
 # Examples
 
 ## Simple
