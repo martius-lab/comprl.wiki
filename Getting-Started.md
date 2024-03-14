@@ -47,8 +47,20 @@ The functions of `IGame` and their expected behavior are: (the same as in the pr
 ## Config File
 
 Using a config file several parameters of the server can be set. When specifying a config file all parameters can also be overwritten by the fitting command line argument. The supported arguments in a config file are:
-- ``
-
+- `--config` path to the config file
+- `--port` Port to listen on
+- `--timeout` Seconds to wait for a player to answer
+- `--game_path` File containing the game logic to run
+- `--game_class` Classname of the game
+- `--log` Log level
+- `--game_db_path` Path to the database file (doesn't have to exist)
+- `--game_db_name` Name of the game table in the file
+- `--user_db_path` Path to the database file
+- `--user_db_name` Name of the user table in the file
+- `--match_quality_threshold` Threshold for matching players
+- `--percentage_min_players_waiting` Percentage of players always waiting in queue
+- `--percental_time_bonus` (Minutes waiting * percentage) added as a time bonus for waiting players
+    
 ## Stored game actions
 
 The actions of each game are stored in a python dict and this dict is stored in a file using the [pickle library](https://docs.python.org/3/library/pickle.html). The actions can be retrieved with the key `""actions""`.
