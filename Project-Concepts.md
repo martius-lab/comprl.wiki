@@ -17,6 +17,22 @@ This Project has 3 types of IDs:
 * Is used to identify the game during runtime
 * Is used as a primary key in the game database
 * files name of the game files with all actions 
+
+
+# Passwords/Tokens
+
+#### Username and Password
+
+* Used for login to the website
+* can be freely chosen
+* username is used for leaderboard
+
+#### Token
+
+* get from the website
+* unique for every user (automatically generated)
+* used for authentication when connecting an agent to the server
+
 # Class structure
 
 # Documentation
