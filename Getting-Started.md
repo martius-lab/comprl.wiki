@@ -53,6 +53,8 @@ Using a config file several parameters of the server can be set. When specifying
 
 For implementing a new client, utilize the `comprl.client` package. Here, you can directly instantiate an `Agent` object or inherit from it. The only required implementation is the `get_step()` function, which is called with the corresponding action. Additionally, override other functions to receive and handle data about games being played or handle any errors that may occur. The flexibility provided by COMPRL allows you to tailor the client to your specific needs.
 
+The `Agent` class also supports decorators for an easy implementation of the needed functions. A simple example for these can be found in [`examples/simple/agent.py`](https://github.com/martius-lab/teamproject-competition-server/blob/main/examples/simple/agent.py).
+
 # Examples
 
 ## Simple
@@ -68,5 +70,7 @@ python -m examples.simple.agent
 ```
 
 ## Rock-Paper-Scissors
+- the two agents play rock-paper-scissors until one of them has won three times
 
 ## Hockey
+- Two agents play several rounds of the [hockey game](https://github.com/martius-lab/laser-hockey-env/). After each round sides are swapped.
