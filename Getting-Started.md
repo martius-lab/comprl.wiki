@@ -113,5 +113,22 @@ python -m examples.simple.agent
 ## Rock-Paper-Scissors
 - the two agents play rock-paper-scissors until one of them has won three times
 
+```sh
+#run game by providing a config file
+python -m comprl.server --config="examples/rockpaperscissors/config.toml"
+
+#run agent
+python -m examples.rockpaperscissors.agent
+```
+
 ## Hockey
 - Two agents play several rounds of the [hockey game](https://github.com/martius-lab/laser-hockey-env/). After each round sides are swapped.
+```sh
+#run game by providing a config file
+python -m comprl.server --config="examples/hockey/config.toml"
+
+#run one of the following agents
+python -m examples.hockey.weak_hockey_agent
+python -m examples.hockey.strong_hockey_agent
+python -m examples.hockey.random_hockey_agent
+```
