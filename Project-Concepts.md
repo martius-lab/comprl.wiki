@@ -19,7 +19,7 @@ This Project has 3 types of IDs:
 * files name of the game files with all actions 
 
 
-# Passwords/Tokens
+# Password/Token
 
 #### Username and Password
 
