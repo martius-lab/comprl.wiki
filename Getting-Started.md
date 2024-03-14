@@ -128,6 +128,12 @@ The functions of `Agent` and their expected behavior are: (the same as in the pr
 
 # Web
 
+* Based on React using Remix and Material UI
+* Users can register by a provided Master-Key.
+* Authentication is implemented by using the Remix-Auth package.
+* Multi-Page-Dashboard
+* Responsive Design
+
 # Examples
 
 ## Simple
