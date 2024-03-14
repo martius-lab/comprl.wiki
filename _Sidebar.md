@@ -8,6 +8,16 @@
 4. [Examples](https://github.com/martius-lab/teamproject-competition-server/wiki/Getting-Started#Examples)
 
 ## [Project Concepts](https://github.com/martius-lab/teamproject-competition-server/wiki/Project-Concepts)
+1. [Class structure](https://github.com/martius-lab/teamproject-competition-server/wiki/Project-Concepts#class-structure)
+2. [IDs](https://github.com/martius-lab/teamproject-competition-server/wiki/Project-Concepts#ids)
+3. [Password/Token](https://github.com/martius-lab/teamproject-competition-server/wiki/Project-Concepts#passwordtoken)
+4. [AMP Protocol](https://github.com/martius-lab/teamproject-competition-server/wiki/Project-Concepts#amp-protocol---sharedcommands)
+5. [Database](https://github.com/martius-lab/teamproject-competition-server/wiki/Project-Concepts#database)
+6. [Matchmaking](https://github.com/martius-lab/teamproject-competition-server/wiki/Project-Concepts#matchmaking)
+7. [Documentation](https://github.com/martius-lab/teamproject-competition-server/wiki/Project-Concepts#documentation)
+8. [Coding conventions](https://github.com/martius-lab/teamproject-competition-server/wiki/Project-Concepts#coding-conventions)
+
+
 ## [External Librarys](https://github.com/martius-lab/teamproject-competition-server/wiki/External%E2%80%90Librarys#networking-engine-twisted-amp-protocol)
 1. [Twisted](https://github.com/martius-lab/teamproject-competition-server/wiki/External%E2%80%90Librarys#networking-engine-twisted-amp-protocol)
 2. [SQLite](https://github.com/martius-lab/teamproject-competition-server/wiki/External%E2%80%90Librarys#database-sqlite)
