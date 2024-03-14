@@ -11,7 +11,14 @@ python -m comprl.server --config="path/to/config.toml"
 ```
 
 ## `IGame` Interface
-The functions of `IGame` and their expected behavior are: (the same as in the presentation slides)
+
+* Derive a new game from the interface `IGame` 
+* Game Class only implements game logic
+* All the networking is handled (e.g. collecting actions, disconnected players)
+* Writing the result into the database is handled
+* Game can be easily modified to a game with more than two players (Matchmaking, Database update)
+
+#### The functions of `IGame` and their expected behavior are: (the same as in the presentation slides)
 - `self.players: dict[PlayerID, Player]`
   Dictionary with all players of the game
 
@@ -95,7 +102,20 @@ For implementing a new client, utilize the `comprl.client` package. Here, you ca
 The `Agent` class also supports decorators for an easy implementation of the needed functions. A simple example for these can be found in [`examples/simple/agent.py`](https://github.com/martius-lab/teamproject-competition-server/blob/main/examples/simple/agent.py).
 
 ## `Agent` Interface
-The functions of `Agent` and their expected behavior are: (the same as in the presentation slides)
+
+* Derive a new agent from the Interface `Agent()` 
+* Either direct: `MyAgent(Agent): ...`
+* Or with decorators:
+
+```python
+myAgent = Agent()
+
+@myAgent.event
+def get_step(obv: list[float]):
+    ...
+```
+
+#### The functions of `Agent` and their expected behavior are: (the same as in the presentation slides)
 
 - `get_step(obv: list[float]) -> list[float]`
 
