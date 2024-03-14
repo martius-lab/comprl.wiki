@@ -21,6 +21,16 @@ For implementing a new client, utilize the `comprl.client` package. Here, you ca
 # Examples
 
 ## Simple
+- `\examples\simple\game.py`
+- agents send integers, these are added up, when the sum reaches 10 the game ends
+- demonstrates basics of a game and easy for testing
+```sh
+#run game by providing a config file
+python -m comprl.server --config="examples/simple/config.toml"
+
+#run agend
+python -m examples.simple.agent
+```
 
 ## Rock-Paper-Scissors
 
