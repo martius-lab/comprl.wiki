@@ -49,6 +49,20 @@ The functions of `IGame` and their expected behavior are: (the same as in the pr
 Using a config file several parameters of the server can be set. When specifying a config file all parameters can also be overwritten by the fitting command line argument. The supported arguments in a config file are:
 - ``
 
+## Stored game actions
+
+The actions of each game are stored in a python dict and this dict is stored in a file using the [pickle library](https://docs.python.org/3/library/pickle.html). The actions can be retrieved with the key `""actions""`.
+
+Additionally the files of hockey games support the following keys:
+- `num_rounds`: number of rounds played
+- `actions_round_0`: actions of the first round
+- `actions_round_1`: actions of the second round
+- ...
+- `actions_round_(num_rounds-1)`: actions of the last round
+- `observations_round_0`: observations of the first round
+- ...
+
+
 # Client
 
 For implementing a new client, utilize the `comprl.client` package. Here, you can directly instantiate an `Agent` object or inherit from it. The only required implementation is the `get_step()` function, which is called with the corresponding action. Additionally, override other functions to receive and handle data about games being played or handle any errors that may occur. The flexibility provided by COMPRL allows you to tailor the client to your specific needs.
