@@ -1,3 +1,5 @@
+# Class structure
+
 # IDs
 
 This Project has 3 types of IDs:
@@ -75,8 +77,6 @@ This Project has 3 types of IDs:
 * $\textit{time bonus} = \textit{combined waiting time in min}\cdot \textit{0.1}$
 * after a match `mu` and `sigma` are updated based on score
 
-
-# Class structure
 
 # Documentation
 
