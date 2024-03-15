@@ -23,3 +23,5 @@
 2. [SQLite](https://github.com/martius-lab/teamproject-competition-server/wiki/External%E2%80%90Librarys#database-sqlite)
 3. [Openskill](https://github.com/martius-lab/teamproject-competition-server/wiki/External%E2%80%90Librarys#machmaking-openskill)
 4. [React](https://github.com/martius-lab/teamproject-competition-server/wiki/External%E2%80%90Librarys#website-react)
+
+## [Teamprojekt](https://github.com/martius-lab/teamproject-competition-server/wiki/Teamprojekt)
