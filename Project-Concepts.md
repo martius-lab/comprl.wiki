@@ -1,5 +1,3 @@
-# Class structure
-
 # IDs
 
 This Project has 3 types of IDs:
