@@ -80,5 +80,7 @@ This Project has 3 types of IDs:
 
 # Documentation
 
+[Here](https://github.com/martius-lab/teamproject-competition-server/tree/main/documentation) a documentation that was generated with [pdoc](https://pdoc.dev). Open `documentation/comprl.html` to see this documentation.
+
 # Coding conventions
 This project follows the [Google-Styleguide](https://google.github.io/styleguide/)
