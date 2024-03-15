@@ -1,4 +1,11 @@
-# Willkommen zum Teamprojekt "Competition Server for Reinforcement Agents"!
+This package was developed as a team project at the University of Tübingen.
+
+## Final presentation
+
+The final presentation as pdf and md can be found in the [presentation folder](https://github.com/martius-lab/teamproject-competition-server/tree/main/presentation).
+
+
+## Teamprojekt "Competition Server for Reinforcement Agents"
 
 In diesem Github Repository wird ein großer Teil Eurer Arbeit stattfinden.
 Bitte stellt sicher, dass Ihr
