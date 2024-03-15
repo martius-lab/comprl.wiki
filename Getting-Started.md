@@ -1,6 +1,6 @@
 # Server
 
-To host your competition, implement a new game by inheriting from the `IGame` class provided by the `comprl.server.interfaces` module. Once your game is fully implemented, use a configuration file or command-line arguments to start the server with the desired configuration.
+To host your competition, implement a new game by inheriting from the `IGame` interface provided by the `comprl.server.interfaces` module (for more see [here](#implementing-the-igame-interface)). Once your game is fully implemented, use a configuration file or command-line arguments to start the server with the desired configuration (for more see [here](#config-file)).
 
 ```sh
 #display all possible command line arguments
@@ -10,20 +10,21 @@ python -m comprl.server --h
 python -m comprl.server --config="path/to/config.toml"
 ```
 
-## `IGame` Interface
+## Implementing the `IGame` Interface
 
-* Derive a new game from the interface `IGame` 
-* Game Class only implements game logic
-* All the networking is handled (e.g. collecting actions, disconnected players)
-* Writing the result into the database is handled
-* Game can be easily modified to a game with more than two players (Matchmaking, Database update)
+The Game Class only implements game logic and does not have to handle networking (e.g. collecting actions, disconnected players), matchmaking or database tasks. In general a Game can also implement a game with more than two players but the Matchmaking and the Database has to be updated for this.
 
-#### The functions of `IGame` and their expected behavior are: (the same as in the presentation slides)
-- `self.players: dict[PlayerID, Player]`
-  Dictionary with all players of the game
+Start implementing the interface with
+```
+from comprl.server.interfaces import IGame, IPlayer
 
-- `self.scores: dict[PlayerID, float]`
-  Dictionary with all scores (defaults to all scores 0.0)
+class MyGame(IGame):
+    def __init__(self, players: list[IPlayer]) -> None:
+        super().__init__(players)
+
+    ...
+```
+and implement all the nececary methods listed below:
 
 - `update(actions: dict[PlayerID, list[float]]) -> bool`
 
@@ -51,9 +52,15 @@ python -m comprl.server --config="path/to/config.toml"
   * Can be used to communicate Statistics at the end of the game
   * e.g. scores, disconnects, rounds, ...
 
+For the impementations the following instance variables can be helpful:
+
+- `self.players: dict[PlayerID, Player]` a dictionary with all players of the game
+
+- `self.scores: dict[PlayerID, float]` a dictionary with all scores (defaults to all scores 0.0)
+
 ## Config File
 
-Using a config file several parameters of the server can be set. When specifying a config file all parameters can also be overwritten by the fitting command line argument. The supported arguments in a config file are:
+To start the server with the game use a toml config file to set several parameters of the server. When specifying a config file all parameters can also be overwritten by the fitting command line argument. The supported arguments in a config file are:
 - `--config` path to the config file
 - `--port` Port to listen on
 - `--timeout` Seconds to wait for a player to answer
@@ -67,6 +74,8 @@ Using a config file several parameters of the server can be set. When specifying
 - `--match_quality_threshold` Threshold for matching players
 - `--percentage_min_players_waiting` Percentage of players always waiting in queue
 - `--percental_time_bonus` (Minutes waiting * percentage) added as a time bonus for waiting players
+
+For exaples of a config file see [here](#examples).
     
 ## Stored game actions
 
