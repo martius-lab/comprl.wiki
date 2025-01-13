@@ -1,3 +1,5 @@
+**This documentation refers to version 0.1.0.  For later versions, some things may be different.**
+
 # Server
 
 To host your competition, implement a new game by inheriting from the `IGame` interface provided by the `comprl.server.interfaces` module (for more see [here](#implementing-the-igame-interface)). Once your game is fully implemented, use a configuration file or command-line arguments to start the server with the desired configuration (for more see [here](#config-file)).
